@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Alan Galindo</title>
+
+    <style>
+        :root {
+            --morado-oscuro: #7b4a88;
+            --morado-medio: #a678b3;
+            --morado-claro: #c59ccf;
+            --fondo: #a06ba6;
+            --texto: #000000;
+        }
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: var(--fondo);
+            color: var(--texto);
+        }
+        header {
+            display: flex;
+            align-items: center;
+            background-color: var(--morado-medio);
+            border-bottom: 2px solid #000;
+        }
+        .logo img {
+            width: 80px;
+            height: auto;
+            margin: 5px 10px;
+        }
+        nav {
+            display: flex;
+            flex-grow: 1;
+            justify-content: space-around;
+        }
+        nav a {
+            text-decoration: none;
+            color: #000;
+            background-color: var(--morado-claro);
+            padding: 15px 20px;
+            border-left: 2px solid #000;
+            border-right: 2px solid #000;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        nav a.activo { background-color: var(--morado-oscuro); color: #fff; }
+        nav a:hover { background-color: var(--morado-oscuro); color: #fff; }
+        main { text-align: center; padding: 60px 20px; }
+        main h1 { font-size: 3em; margin-bottom: 20px; }
+        main p { font-size: 1.3em; }
+        .imagen img {
+            margin-top: 30px;
+            width: 250px;
+            border: 5px solid white;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="logo.png" alt="Logo"></div>
+        <nav>
+            <a href="index.html" class="activo">Inicio</a>
+            <a href="dibujo.html">Dibujo Tradicional</a>
+            <a href="fotografia.html">Fotografía</a>
+            <a href="ilustracion.html">Ilustración</a>
+            <a href="creacion.html">Creación de Personaje</a>
+            <a href="audiovisual.html">Audiovisual</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Portafolio</h1>
+        <p>Hola soy Alan "Ali"
+        Soy productor multimedia, Apasionado por el arte en general
+        Aqui podras ver varios de mis trabajos
+        Desde ilustraciones hasta audiovisuales.</p>
+        
+        <div class="imagen">
+            <img src="ali.jpg" alt="Dibujo de Alan Galindo">
+        </div>
+    </main>
+</body>
+</html>

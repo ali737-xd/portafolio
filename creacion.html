@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creación de Personaje - Alan Galindo</title>
+<style>
+:root{--morado-oscuro:#7b4a88;--morado-medio:#a678b3;--morado-claro:#c59ccf;--fondo:#a06ba6;--texto:#000;}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background-color:var(--fondo);color:var(--texto);}
+header{display:flex;align-items:center;background-color:var(--morado-medio);border-bottom:2px solid #000;}
+.logo img{width:80px;margin:5px 10px;}
+nav{display:flex;flex-grow:1;justify-content:space-around;}
+nav a{text-decoration:none;color:#000;background-color:var(--morado-claro);padding:15px 20px;border-left:2px solid #000;border-right:2px solid #000;transition:0.3s;font-weight:bold;}
+nav a.activo{background-color:var(--morado-oscuro);color:#fff;}
+nav a:hover{background-color:var(--morado-oscuro);color:#fff;}
+main{text-align:center;padding:40px;}
+h1{color:#fff;background:var(--morado-oscuro);display:inline-block;padding:10px 20px;border-radius:10px;}
+.galeria{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:40px;}
+.galeria img{width:300px;border-radius:10px;border:3px solid white;cursor:pointer;transition:.3s;}
+.galeria img:hover{transform:scale(1.05);}
+.lightbox{display:none;position:fixed;z-index:999;padding:60px;background:rgba(0,0,0,0.8);top:0;left:0;width:100%;height:100%;justify-content:center;align-items:center;}
+.lightbox img{max-width:80%;border-radius:10px;}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><img src="logo.png" alt="Logo"></div>
+<nav>
+<a href="index.html">inicio</a>
+<a href="dibujo.html">Dibujo Tradicional</a>
+<a href="fotografia.html">Fotografía</a>
+<a href="ilustracion.html">Ilustración</a>
+<a href="creacion.html" class="activo">Creación de Personaje</a>
+<a href="audiovisual.html">Audiovisual</a>
+</nav>
+</header>
+<main>
+<h1>Creación de Personaje</h1>
+<div class="galeria">
+<img src="duke.jpg">
+<img src="grey.jpg">
+<img src="alune.jpg">
+<img src="oc.jpg">
+</div>
+<div class="lightbox" id="lightbox"><img src=""></div>
+</main>
+<script>
+const imgs=document.querySelectorAll('.galeria img');
+const lb=document.getElementById('lightbox');
+const lbimg=lb.querySelector('img');
+imgs.forEach(i=>i.addEventListener('click',()=>{lb.style.display='flex';lbimg.src=i.src;}));
+lb.addEventListener('click',()=>lb.style.display='none');
+</script>
+</body>
+</html>
